@@ -1,0 +1,57 @@
+{
+  "scope": "Historical public planning text; not executed instructions or implemented-feature evidence.",
+  "source_repository": "Hamzisticcs/Hamzisticcs",
+  "issues": [
+    {
+      "number": 4,
+      "title": "[MODULE-04] Sensitive File & Directory Discovery",
+      "body": null,
+      "state": "open",
+      "created_at": "2026-04-07T20:44:05Z",
+      "updated_at": "2026-04-07T20:44:05Z",
+      "html_url": "https://github.com/Hamzisticcs/Hamzisticcs/issues/4",
+      "author": "Hamzisticcs",
+      "comments": []
+    },
+    {
+      "number": 3,
+      "title": "[MODULE-03] Cloud Leakage & Third-Party Audit",
+      "body": null,
+      "state": "open",
+      "created_at": "2026-04-07T20:43:50Z",
+      "updated_at": "2026-04-07T20:43:50Z",
+      "html_url": "https://github.com/Hamzisticcs/Hamzisticcs/issues/3",
+      "author": "Hamzisticcs",
+      "comments": []
+    },
+    {
+      "number": 2,
+      "title": "[MODULE-02] Infrastructure & Network Recon Module",
+      "body": "\ud83d\udee0\ufe0f Technical Documentation: Module-02\nPrimary Goal: Mapping the internal network structure and monitoring systems through passive leaks.\n\n\ud83c\udfaf Audit Targets:\nMonitoring Suites: Kibana, Grafana, and Splunk dashboard exposures.\n\nDevOps Tools: Rancher, Portainer, and TeamCity authentication pages.\n\nMiddleware: Tomcat Manager, Oracle WebLogic, and WebSphere console leaks.",
+      "state": "open",
+      "created_at": "2026-04-07T20:43:33Z",
+      "updated_at": "2026-04-07T20:55:08Z",
+      "html_url": "https://github.com/Hamzisticcs/Hamzisticcs/issues/2",
+      "author": "Hamzisticcs",
+      "comments": []
+    },
+    {
+      "number": 1,
+      "title": "[MODULE-01] Authentication & Access Control Suite",
+      "body": "\ud83d\udee0\ufe0f Technical Documentation: Module-01\nPrimary Goal: Automated discovery of publicly indexed administrative interfaces.\n\n\ud83c\udfaf Audit Targets:\nInfrastructure Hardware: Kubernetes Dashboards, iDRAC Login, Cisco WebVPN.\n\nNetwork Components: Router/Firewall management consoles (Palo Alto, FortiGate).\n\nCommunication Systems: VoIP/PBX administration panels (FreePBX).\n\n\ud83d\udee1\ufe0f Compliance & Methodology:\nThis module utilizes Google Dorking via Tor SOCKS5 to identify exposed assets without direct scanning.\n\nReports generated highlight the URL, Interface Type, and Risk Level for immediate remediation.\n",
+      "state": "open",
+      "created_at": "2026-04-07T20:42:40Z",
+      "updated_at": "2026-04-07T20:54:46Z",
+      "html_url": "https://github.com/Hamzisticcs/Hamzisticcs/issues/1",
+      "author": "Hamzisticcs",
+      "comments": [
+        {
+          "body": "working\n",
+          "author": "Hamzisticcs",
+          "created_at": "2026-04-07T20:47:16Z",
+          "html_url": "https://github.com/Hamzisticcs/Hamzisticcs/issues/1#issuecomment-4202109753"
+        }
+      ]
+    }
+  ]
+}

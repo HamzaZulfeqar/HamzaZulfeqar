@@ -1,52 +1,36 @@
-<h1 align="center">Hi 👋, I'm Hamza</h1>
-<h3 align="center">Implementing pfSense Perimeter Defense, Wazuh SIEM Monitoring, and HAProxy Traffic Management</h3>
+# Hamza Zulfiqar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hamzisticcs&label=Profile%20views&color=0e75b6&style=flat" alt="hamzisticcs" /> </p>
+Cybersecurity student focused on authorized web and API security testing, defensive monitoring and Python automation.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hamzisticcs" alt="hamzisticcs" /></a> </p>
+I build security tools and document their scope, evidence and limitations. My work covers authorization analysis, reconnaissance, SIEM/SOAR workflows, and security reporting.
 
-- 🔭 **Hands-on Experience:** Currently maintaining an integrated **SOC Infrastructure** where I have successfully deployed a **Wazuh SIEM cluster** to monitor cross-platform endpoints (Windows/Ubuntu). I manage perimeter security via **pfSense** and high-availability traffic through **HAProxy**.
+## Projects
 
-- 🌱 **Advanced Skillset:** Actively implementing **Automated Threat Intelligence** by integrating VirusTotal APIs for real-time malware analysis and hardening enterprise-grade virtualized networks.
+| Project | Focus |
+|---|---|
+| [ACRA API Security Intelligence Engine](https://github.com/HamzaZulfeqar/acra-api-security-intelligence-engine) | API authorization analysis, contextual risk and evidence correlation |
+| [ACRA Burp Authorization Auditor](https://github.com/HamzaZulfeqar/ACRA-Burp-Authorization-Auditor) | Authorization auditing across users, roles, tenants and workflow context |
+| [0x9 XSS Strike](https://github.com/HamzaZulfeqar/0x9-XSS-Strike) | Authorized XSS testing and structured reporting |
+| [Blackhound Recon](https://github.com/HamzaZulfeqar/blackhound-ptaas-recon) | Scoped reconnaissance and evidence-based reporting |
+| [Integrated Perimeter Defense Lab](https://github.com/HamzaZulfeqar/integrated-perimeter-defense-lab) | Preserved pfSense/Wazuh lab documentation; implementation materials are not yet published |
 
-- 👯 **Collaborative Interest:** Looking to join teams focused on **Open-Source SIEM/SOAR** development and contributing to mature penetration testing frameworks for industrial use.
+Repository descriptions identify project scope, not independent certification or production readiness. Private projects remain access-controlled.
 
-- 🤝 **Technical Focus:** Specialized in **Custom Wazuh Decoder Development** and fine-tuning HAProxy configurations to eliminate single points of failure in security architectures.
+## Technical interests
 
-- 👨‍💻 **Portfolio Projects:** Explore my full range of **Technical Documentation and Lab Deployments** [**here**](https://github.com/hamzisticcs?tab=repositories).
+- Web and API security: authorization, OWASP risks and structured testing
+- Defensive security: Wazuh, pfSense, SIEM/SOAR workflows and host visibility
+- Automation and analysis: Python, Bash, Linux, logs and evidence handling
+- Networking: firewall policies, traffic management and authorized lab validation
 
-- 💬 **Ask me about:** **Continuous Security Monitoring (CSM)**, real-time **File Integrity Monitoring (FIM)**, and architecting resilient firewall policies in **pfSense**.
+## Additional public work
 
-- 📫 **Connect with me:** [**LinkedIn**](https://linkedin.com/in/hamzisticcs) — Open to discussions regarding SOC operations, incident response, and network security.
+[Malware analysis](https://github.com/HamzaZulfeqar/Malware-Analysis) ? [Information assurance](https://github.com/HamzaZulfeqar/Information-Assurance-Project) ? [Reconnaissance internship project](https://github.com/HamzaZulfeqar/Annon__Internship__dorkhound) ? [CMS extension exposure research](https://github.com/HamzaZulfeqar/CMS-Extension-Exposure-Search)
 
-- 📄 **Professional Philosophy:** I specialize in transforming complex security concepts into **documented, production-ready lab environments**, bridging the gap between theoretical vulnerabilities and practical defense.
+Earlier portfolio descriptions, internship notes and planning material are retained in the [public archive](archive/INDEX.md). They have not been silently converted into current employment or completed-feature claims.
 
-- ⚡ **Fun fact:** I have a sharp eye for both **malicious log patterns** and high-shutter event photography—I find that both require extreme attention to detail and perfect timing.
+## Contact
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hamzisticcs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hamzisticcs" height="30" width="40" /></a>
-<a href="https://instagram.com/hamzazulfeqar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hamzazulfeqar" height="30" width="40" /></a>
-</p>
+[GitHub ? HamzaZulfeqar](https://github.com/HamzaZulfeqar) ? [LinkedIn](https://www.linkedin.com/in/hamzisticcs)
 
-<h3 align="left">Security Toolkit & Languages:</h3>
-<p align="left"> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-</p>
-
-<h3 align="left">Live SOC Dashboard (Sample):</h3>
-<p align="left">
-  <img src="https://your-image-hosting-link.com/wazuh-dashboard.png" alt="Wazuh Dashboard Screenshot" width="100%" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=hamzisticcs&show_icons=true&locale=en&layout=compact" alt="hamzisticcs" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=hamzisticcs&show_icons=true&locale=en" alt="hamzisticcs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamzisticcs&" alt="hamzisticcs" />
-</p>
+Security testing must remain within explicit authorization and scope. Do not share credentials, private evidence or database backups through public repositories.
